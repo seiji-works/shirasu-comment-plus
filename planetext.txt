@@ -1,0 +1,5 @@
+shirasu-comment-plus/
+├── shirasu-danmaku.user.js
+├── shirasu-comment-viewer.user.js
+├── README.md
+└── LICENSE
